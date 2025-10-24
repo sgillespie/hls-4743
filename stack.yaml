@@ -1,0 +1,8 @@
+snapshot: ghc-9.8.4
+
+packages:
+  - .
+
+extra-deps:
+  - split-0.2.5
+
